@@ -2,29 +2,31 @@
 
 **Turn AI peer-to-peer.**
 
-What if the judgment you bring to one AI could travel with you to the next?
+Sometimes you only know what you wanted once you see what you and an AI have made together.
 
-An architect asks an AI to sketch a house. Looking at the first draft, she moves the kitchen window so a parent can see the garden while cooking. She never thought to put that in the brief. It took seeing the drawing to recognize what mattered.
+## Ursa Major
 
-The next time she works with a different model, she has to teach it the same lesson. Someone designing another house might benefit from that insight, too, without ever seeing her plans.
+With your permission, Ursa Major would start with the finished work and trace it back through the conversation, drafts, and edits that produced it. The goal is to reverse-engineer the judgment you brought to the result, without asking you to rate responses, rank alternatives, or classify your preferences.
 
-## The peer-to-peer idea
+In one of Ursa’s early design trials, the person working with the AI asked for a constellation to stay still as the mouse moved. Later, they asked for the constellation to appear wherever the cursor was.
 
-Ursa starts from Friedrich Hayek’s insight that the knowledge a society depends on is dispersed among the people in it. Every day, people bring some of that knowledge to AI when they revise a draft, reject a suggestion, or find a better way to solve a problem.
+Which instruction should the next model remember?
 
-Ursa asks how that knowledge could flow in two directions.
+Both made sense at the time. A vote halfway through would have turned a passing thought into a lasting rule. The finished design gives us a way to look back and ask what each instruction was trying to accomplish.
 
-**Ursa Major** would let you carry your tuning from one model to another. You would decide which corrections reflect a lasting preference and which belong to a single project.
-
-**Ursa Minor** would let models learn from patterns across many people’s corrections. With your permission, your device would share only a signal derived from those choices. Your conversations and original work would stay on your device.
-
-In the architect’s case, the useful lesson might be a question a model learns to ask the next family. *What would you like to be able to see from the kitchen?*
+Ursa Major would trace what the AI proposed, what you changed, and what made it into the final version. A detail can survive simply because you ran out of time. One project can call for a choice you would never make again. Across projects, recurring corrections could reveal something worth carrying into your next model. That is your **tuning**.
 
 ## Four principles of intelligence
 
 1. **Distributed intelligence.** The information a decision needs is dispersed across many individuals. No single observer ever holds it whole.
-2. **Discovery of intelligence.** Generation discovers facts that would otherwise stay unknown. If the result could be specified beforehand, there would be nothing to discover.
-3. **Tacit intelligence.** Much of what people know cannot be stated as rules. It shows up only in action, applied to a particular case.
+2. **Discovery of intelligence.** Generation discovers facts that would otherwise stay unknown. If the result could be specified beforehand, there would be nothing to discover. Sometimes what you discover in the act of making something is your own preference.
+3. **Tacit intelligence.** Much of what people know cannot be stated as rules. It shows up only in action, applied to a particular case. You can recognize that a design finally works without being able to write a rule for making it.
 4. **Pretence of intelligence.** Claims of information sufficient for central assessment always overreach. Systems built on them conform to the measure, not the world.
 
-*Ursa is in development. This repository describes the concept. There is no public release yet.*
+## Why peer-to-peer?
+
+Ursa takes Friedrich Hayek’s idea of dispersed knowledge into AI. Millions of people bring judgment to the work they do with models. What could those models learn from the results?
+
+**Ursa Major** would carry your tuning across the models you use. **Ursa Minor** would let models learn from patterns across many people’s work. Sharing would require separate permission. Only a derived signal would leave your device. Your conversations and original work would stay private.
+
+*Ursa is in development. The current focus is Ursa Major. There is no public release yet.*
